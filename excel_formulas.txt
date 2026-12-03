@@ -1,0 +1,38 @@
+
+EXCEL REPORTING FORMULAS
+
+Assume:
+Column D = Billed Amount
+Column E = Paid Amount
+Column F = Claim Status
+Column G = Days To Pay
+
+1. Total Revenue
+=SUM(D2:D16)
+
+2. Total Collections
+=SUM(E2:E16)
+
+3. Outstanding Amount
+=SUM(D2:D16)-SUM(E2:E16)
+
+4. Total Number of Claims
+=COUNTA(A2:A16)
+
+5. Number of Paid Claims
+=COUNTIF(F2:F16,"Paid")
+
+6. Number of Pending Claims
+=COUNTIF(F2:F16,"Pending")
+
+7. Number of Denied Claims
+=COUNTIF(F2:F16,"Denied")
+
+8. Average Payment Days
+=AVERAGE(G2:G16)
+
+9. Collection Rate
+=SUM(E2:E16)/SUM(D2:D16)*100
+
+10. Outstanding for Each Claim
+=D2-E2

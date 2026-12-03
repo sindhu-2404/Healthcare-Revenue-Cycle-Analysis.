@@ -1,65 +1,56 @@
-# 🏥 Healthcare Revenue Cycle Management - Data Analysis
 
-**📊 Transforming Healthcare Data into Financial Insights 🚀**
+# Healthcare Revenue Cycle Management – Data Analysis
 
-## 🌟 Project Description
+## Project Overview
+This project analyzes hospital billing and insurance
+claim data to understand revenue performance.
 
-This project analyzes hospital billing and insurance claim data to understand revenue performance and improve healthcare financial management.
+## Objective
+To analyze hospital claims, identify pending and denied
+payments, calculate outstanding revenue, and monitor
+financial performance using reporting techniques.
 
-## 🎯 Project Objectives
+## Dataset
+The dataset contains:
+- Claim ID
+- Patient Type
+- Department
+- Billed Amount
+- Paid Amount
+- Claim Status
+- Days to Pay
 
-- 💰 Analyze hospital revenue.
-- 📊 Track payment collections.
-- 🔍 Identify pending and denied claims.
-- 📉 Calculate outstanding amounts.
-- 📈 Monitor collection rates.
+## Tools Used
+- Microsoft Excel
+- SQL
+- Power BI
+- Power Query
+- Power Automate (workflow concept)
 
-## 🛠️ Tools Used
+## Key Performance Indicators (KPIs)
+1. Total Revenue
+2. Total Collections
+3. Outstanding Amount
+4. Collection Rate
+5. Denied Claims
+6. Pending Claims
+7. Average Payment Days
 
-- 📗 Microsoft Excel
-- 🗄️ SQL
-- 📊 Power BI
-- 🔄 Power Query
-- ⚡ Power Automate (workflow concept)
+## Analysis Performed
+- Total revenue calculation
+- Department-wise analysis
+- Patient type-wise analysis
+- Pending and denied claim analysis
+- Payment delay identification
+- Collection rate calculation
 
-## 📂 Dataset
+## Business Benefits
+- Helps monitor hospital revenue.
+- Identifies delayed payments.
+- Highlights denied insurance claims.
+- Supports better financial decisions.
 
-- Sample Healthcare Claims Dataset.
-- **Total Records:** 15
-- Includes hospital billing, payments, and claim status information.
-
-## 📈 Key Performance Indicators
-
-- 💰 **Total Revenue**
-- 💵 **Total Collections**
-- 📉 **Outstanding Amount**
-- 📊 **Collection Rate**
-- ✅ **Paid Claims**
-- ⏳ **Pending Claims**
-- ❌ **Denied Claims**
-
-## 📊 Power BI Dashboard
-
-The dashboard displays revenue, collections, outstanding amounts, and claim performance through interactive visualizations.
-
-## 🗄️ SQL Analysis
-
-SQL queries are used for:
-
-- Revenue calculation.
-- Department-wise analysis.
-- Claim status analysis.
-- Payment delay analysis.
-
-## 📁 Project Files
-
-- 📄 claims_data.csv
-- 🗄️ analysis.sql
-- 📗 excel_formulas.txt
-- 📊 Power BI Dashboard
-- 📸 Screenshots
-
-## 📝 Conclusion
-
-This project demonstrates basic healthcare data analysis, reporting, and business intelligence skills.
-
+## Conclusion
+This project demonstrates basic data analysis,
+SQL reporting, Excel calculations, and business
+intelligence concepts using sample healthcare data.

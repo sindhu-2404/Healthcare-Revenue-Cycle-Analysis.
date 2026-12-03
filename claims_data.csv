@@ -1,0 +1,17 @@
+
+Claim_ID,Patient_Type,Department,Billed_Amount,Paid_Amount,Claim_Status,Days_To_Pay
+C101,Insurance,Cardiology,10000,10000,Paid,10
+C102,Insurance,Orthopedics,15000,5000,Pending,25
+C103,Insurance,Neurology,8000,0,Denied,30
+C104,Self-Pay,Cardiology,12000,12000,Paid,5
+C105,Insurance,Orthopedics,20000,15000,Pending,20
+C106,Self-Pay,Neurology,9000,9000,Paid,7
+C107,Insurance,Cardiology,18000,0,Denied,35
+C108,Insurance,Neurology,14000,10000,Pending,18
+C109,Self-Pay,Orthopedics,11000,11000,Paid,6
+C110,Insurance,Cardiology,16000,16000,Paid,12
+C111,Insurance,Neurology,13000,3000,Pending,28
+C112,Self-Pay,Cardiology,7000,7000,Paid,4
+C113,Insurance,Orthopedics,22000,0,Denied,40
+C114,Insurance,Neurology,17000,17000,Paid,15
+C115,Self-Pay,Orthopedics,6000,3000,Pending,22
